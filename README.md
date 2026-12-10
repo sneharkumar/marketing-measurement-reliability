@@ -1,1 +1,1 @@
-# marketing-measurement-reliability
+# marketing-measurement-reliability E01 - E08
