@@ -1,1 +1,17 @@
-# marketing-measurement-reliability E01 - E08
+# Marketing Measurement Reliability
+
+## Overview
+
+## Tools & Technologies
+
+## Experimental Environment
+
+## Experiment Design
+
+## E01 — Controlled Measurement Baseline
+### Objective
+### Experimental Setup
+### Events Tested
+### Methodology
+### Pilot Results
+### Limitations
