@@ -1,4 +1,5 @@
 # Marketing Measurement Reliability
+This project checks how accurately marketing analytics platforms capture user interactions, conversions and acquisition sources under different browsing conditions and AI-driven customer journeys.
 
 # E01 to E08
 
