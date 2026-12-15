@@ -1,4 +1,4 @@
-# Marketing Measurement Reliability Lab
+# Marketing Measurement Reliability
 
 # Overview
 
